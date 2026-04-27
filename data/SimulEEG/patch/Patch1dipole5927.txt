@@ -1,0 +1,5 @@
+ Patch ID (vertex) = ???
+Corresponding Triangle ID 
+Number of Triangles in Patch : 1 
+ All Patch Triangle IDs :
+5927
